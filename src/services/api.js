@@ -1,6 +1,8 @@
 import axios from "axios";
 // import { serverUrl } from "../../config/serverUrl";
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3000';
+const API_BASE_URL = import.meta.env.Server_Url || "https://complaint-management-system-uh7r.onrender.com"
+console.log("Api_BASe_URl",API_BASE_URL);
+
 
 
 const api = axios.create({
