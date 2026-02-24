@@ -44,11 +44,11 @@ export const LoginPage = () => {
 
   // 🔐 OAuth redirects (backend endpoints)
   const handleGoogleLogin = () => {
-    window.location.href = "http://localhost:3000/auth/google";
+    window.location.href = `${process.env.Server_Url}/auth/google`;
   };
 
   const handleGithubLogin = () => {
-    window.location.href = "http://localhost:3000/auth/github";
+    window.location.href = `${process.env.Server_Url}/auth/github`;
   };
 
   return (
