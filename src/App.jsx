@@ -12,6 +12,8 @@ import { AuthBootstrap } from "./components/auth/AuthBootstrap";
 import { ForgotPassword } from "./components/pages/ForgotPassword";
 import { ResetPassword } from "./components/pages/ResetPassword";
 import { ChangePassword } from "./components/pages/ChangePassword";
+import OAuthSuccess from "./components/auth/OAuthSuccess";
+import { SetPassWord } from "./components/pages/SetPassword";
 
 function App() {
   return (
@@ -26,6 +28,9 @@ function App() {
               <Route path="/forgot-password" element={<ForgotPassword/>} />
               <Route path="/reset-password" element={<ResetPassword/>} />
               <Route path="/change-password" element={<ChangePassword />} />
+              <Route path="/oauth-success" element={<OAuthSuccess />} />
+              <Route path="/set-password" element = {<SetPassWord/>}/>
+              
               <Route
                 path="/Admindashboard"
                 element={

@@ -26,6 +26,10 @@ async changePassword(data) {
   console.log("Calling URL:", api.defaults.baseURL + "/change-password");
   const response = await api.post("/change-password", data);
   return response.data;
-}
+},
 
+async setPassword(data){
+  const response = await api.post("/set-password",data);
+  return response.data;
+},
 };

@@ -79,8 +79,11 @@ const handleDrop = (e) => {
 
   const handleChangePassword = () => {
     navigate("/change-password");
-    
   };
+
+  const handleSetPassword = ()=>{
+    navigate("/set-password")
+  }
 
   if (loading) return <LoadingSpinner />;
 
@@ -202,7 +205,7 @@ const handleDrop = (e) => {
               </div>
 
               {/* Change Password Button */}
-              <div className="pt-4">
+              <div className="pt-4 flex justify-between gap-2">
                 <button
                   onClick={handleChangePassword}
                   className="w-full flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-xl font-medium transition shadow-md"
@@ -210,6 +213,14 @@ const handleDrop = (e) => {
                   <Lock className="w-5 h-5" />
                   Change Password
                 </button>
+                {userDetails.provider == "oauth" ? <button
+                  onClick={handleSetPassword}
+                  className="w-full flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-xl font-medium transition shadow-md"
+                >
+                  <Lock className="w-5 h-5" />
+                  Set Password
+                </button> : " "}
+                
               </div>
             </div>
 
