@@ -30,7 +30,6 @@ function App() {
               <Route path="/change-password" element={<ChangePassword />} />
               <Route path="/oauth-success" element={<OAuthSuccess />} />
               <Route path="/set-password" element = {<SetPassWord/>}/>
-              
               <Route
                 path="/Admindashboard"
                 element={
